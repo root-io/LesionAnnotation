@@ -1,0 +1,29 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/SF-Pro-Display-Thin.otf",
+      "sha1": "40ad699b57e92ff5e12657909217911d8711ecdf"
+    },
+    {
+      "path": "assets/fonts/SF-Pro-Display-Light.otf",
+      "sha1": "2344f55b9933cb6d774e5ea25d0c17402c25fa2d"
+    },
+    {
+      "path": "assets/fonts/SF-Pro-Display-Regular.otf",
+      "sha1": "9b1901d3d983468691b5b6fdb44cee4b6ddcc986"
+    },
+    {
+      "path": "assets/fonts/SF-Pro-Display-Bold.otf",
+      "sha1": "3a4e401aecda1e95619e43364dda3f19287121a8"
+    },
+    {
+      "path": "assets/fonts/SF-Pro-Display-Medium.otf",
+      "sha1": "fe266d7b78cbc3f8848ca7dd97dd971ea4a53953"
+    },
+    {
+      "path": "assets/fonts/SF-Pro-Display-Semibold.otf",
+      "sha1": "cb2470c729fc7538ea48312941fff3c2c8936535"
+    }
+  ]
+}
